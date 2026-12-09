@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TruthCheck AI | Is This News Real?</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="mark">✓</span> TruthCheck <b>AI</b></a>
+<nav><a href="#how">How it works</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow">THINK BEFORE YOU SHARE</div>
+<h1>Is this news <span>real?</span></h1>
+<p class="sub">Check a news claim, discover related coverage, and review evidence before sharing it.</p>
+<div class="panel">
+<label for="claim">Paste a news message or claim</label>
+<textarea id="claim" placeholder="Example: A message claims that all colleges in Karnataka will be closed tomorrow..."></textarea>
+<div class="actions"><span class="hint">For best results, include the place and date.</span><button id="verifyBtn" onclick="verifyNews()">Check this news <span>→</span></button></div>
+</div>
+<div id="status" class="status" aria-live="polite"></div>
+<div id="result" class="result hidden"></div>
+</section>
+<section id="how" class="how">
+<div class="eyebrow">SIMPLE. TRANSPARENT. RESPONSIBLE.</div><h2>How TruthCheck AI works</h2>
+<div class="steps">
+<div><i>01</i><h3>Submit a claim</h3><p>Paste the message or headline you want to check.</p></div>
+<div><i>02</i><h3>Find coverage</h3><p>Discover related news articles from the GDELT news database.</p></div>
+<div><i>03</i><h3>Review evidence</h3><p>Open the sources and compare the exact claim, date and context.</p></div>
+</div>
+</section>
+<section id="about" class="disclaimer"><b>Important:</b> Related articles are evidence leads, not automatic proof. This prototype marks claims as Unverified until evidence is independently assessed.</section>
+</main>
+<footer>TruthCheck AI · Hackathon prototype · Verify before you amplify.</footer>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body></html>
